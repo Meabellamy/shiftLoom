@@ -1,0 +1,29 @@
+{
+    "name": "university-schedule-system",
+    "version": "1.0.0",
+    "description": "Sistema profesional de gestión de horarios para profesores universitarios",
+    "private": true,
+    "workspaces": [
+        "client",
+        "server"
+    ],
+    "scripts": {
+        "dev": "npm run dev:client & npm run dev:server",
+        "dev:client": "npm run dev --workspace=client",
+        "dev:server": "npm run dev --workspace=server",
+        "build": "npm run build --workspace=client",
+        "start": "npm run start --workspace=server"
+    },
+    "keywords": [
+        "schedule",
+        "university",
+        "pdf",
+        "management"
+    ],
+    "author": "",
+    "license": "MIT",
+    "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=9.0.0"
+    }
+}
